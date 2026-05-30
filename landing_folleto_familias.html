@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pantallas y Familia – Folleto para Padres</title>
+
+<!-- Open Graph (previsualización en WhatsApp / email) -->
+<meta property="og:title" content="Pantallas y Familia: ¡Cuidémonos Juntos!">
+<meta property="og:description" content="Guía gratuita para familias sobre el uso saludable de las pantallas. Descargala y compartila.">
+<meta property="og:type" content="website">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy:      #0d1b2a;
+  --dark-blue: #1b3a5c;
+  --mid-blue:  #1e6091;
+  --sky:       #2e86c1;
+  --light-sky: #5dade2;
+  --pale-sky:  #aed6f1;
+  --ice:       #d6eaf8;
+  --mist:      #eaf4fb;
+  --white:     #ffffff;
+  --text-dark: #1a2535;
+  --text-mid:  #2e4057;
+  --text-light:#5d7a99;
+}
+
+html, body {
+  min-height: 100%;
+  font-family: 'Nunito', sans-serif;
+  background: linear-height(160deg, #eaf4fb, #d6eaf8);
+  background: linear-gradient(160deg, #eaf4fb 0%, #d6eaf8 60%, #eaf4fb 100%);
+  color: var(--text-dark);
+}
+
+/* ── HERO ── */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--dark-blue) 55%, var(--mid-blue) 100%);
+  padding: 52px 24px 44px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before, .hero::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.hero::before {
+  width: 280px; height: 280px;
+  background: rgba(93,173,226,.10);
+  top: -80px; right: -60px;
+}
+.hero::after {
+  width: 200px; height: 200px;
+  background: rgba(46,134,193,.09);
+  bottom: -60px; left: -40px;
+}
+.badge {
+  display: inline-block;
+  background: rgba(93,173,226,.22);
+  color: var(--pale-sky);
+  font-size: 10px; font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase;
+  padding: 5px 16px; border-radius: 30px;
+  border: 1px solid rgba(93,173,226,.30);
+  margin-bottom: 18px;
+}
+.hero-emoji { font-size: 40px; margin-bottom: 12px; display: block; }
+.hero h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(22px, 5vw, 30px);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+.hero h1 span { color: var(--light-sky); }
+.hero p {
+  font-size: 14px;
+  color: var(--pale-sky);
+  max-width: 420px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ── MAIN ── */
+.main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 28px 20px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── INTRO CARD ── */
+.intro-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(13,27,42,.09);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.intro-card h2 {
+  font-size: 16px; font-weight: 800;
+  color: var(--text-dark);
+}
+.intro-card p {
+  font-size: 13.5px;
+  color: var(--text-mid);
+  line-height: 1.65;
+}
+.intro-card .highlight {
+  background: var(--mist);
+  border-left: 4px solid var(--sky);
+  border-radius: 0 12px 12px 0;
+  padding: 12px 16px;
+  font-size: 13px;
+  color: var(--text-mid);
+  line-height: 1.55;
+}
+
+/* ── WHAT'S INSIDE ── */
+.inside-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 22px 24px;
+  box-shadow: 0 4px 20px rgba(13,27,42,.09);
+}
+.inside-card h2 {
+  font-size: 15px; font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+.inside-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inside-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.i-icon {
+  width: 36px; height: 36px;
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 17px;
+  flex-shrink: 0;
+}
+.i-icon.blue  { background: var(--ice); }
+.i-icon.teal  { background: #d0f0e8; }
+.i-icon.slate { background: #dce8f0; }
+.i-icon.mist  { background: var(--mist); }
+.i-title { font-size: 13px; font-weight: 800; color: var(--text-dark); margin-bottom: 2px; }
+.i-desc  { font-size: 12px; color: var(--text-light); line-height: 1.45; }
+
+/* ── CTA BUTTONS ── */
+.cta-card {
+  background: linear-gradient(135deg, var(--sky) 0%, var(--mid-blue) 100%);
+  border-radius: 20px;
+  padding: 26px 24px;
+  text-align: center;
+  box-shadow: 0 6px 24px rgba(30,96,145,.25);
+}
+.cta-card h2 {
+  font-size: 17px; font-weight: 800;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+.cta-card p {
+  font-size: 13px;
+  color: rgba(255,255,255,.80);
+  margin-bottom: 22px;
+  line-height: 1.5;
+}
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 340px;
+  margin: 0 auto;
+}
+.btn {
+  display: block;
+  width: 100%;
+  padding: 15px 20px;
+  border-radius: 40px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  transition: transform .15s, box-shadow .15s;
+}
+.btn:active { transform: scale(.97); }
+.btn-primary {
+  background: var(--white);
+  color: var(--mid-blue);
+  box-shadow: 0 4px 14px rgba(0,0,0,.15);
+}
+.btn-primary:hover { box-shadow: 0 6px 20px rgba(0,0,0,.20); }
+.btn-secondary {
+  background: rgba(255,255,255,.15);
+  color: var(--white);
+  border: 2px solid rgba(255,255,255,.35);
+}
+.btn-secondary:hover { background: rgba(255,255,255,.22); }
+
+/* ── SHARE STRIP ── */
+.share-strip {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 22px 24px;
+  box-shadow: 0 4px 20px rgba(13,27,42,.09);
+  text-align: center;
+}
+.share-strip h2 {
+  font-size: 14px; font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+.share-strip p {
+  font-size: 12px;
+  color: var(--text-light);
+  margin-bottom: 16px;
+}
+.share-btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: opacity .15s;
+}
+.share-btn:hover { opacity: .85; }
+.share-wa   { background: #25D366; color: #fff; }
+.share-mail { background: var(--mid-blue); color: #fff; }
+.share-copy { background: var(--mist); color: var(--sky); border: 1.5px solid var(--ice); }
+
+.copy-feedback {
+  font-size: 12px;
+  color: var(--sky);
+  margin-top: 10px;
+  height: 16px;
+  transition: opacity .3s;
+  opacity: 0;
+}
+.copy-feedback.show { opacity: 1; }
+
+/* ── MODAL OVERLAY ── */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(10,20,35,.55);
+  backdrop-filter: blur(4px);
+  z-index: 100;
+  align-items: flex-start;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 16px 0 40px;
+}
+.modal-overlay.open { display: flex; }
+.modal-box {
+  background: var(--white);
+  border-radius: 24px;
+  width: min(95vw, 680px);
+  max-height: 88vh;
+  overflow-y: auto;
+  box-shadow: 0 24px 60px rgba(0,0,0,.25);
+  position: relative;
+  margin: auto;
+}
+.modal-close {
+  position: sticky;
+  top: 12px;
+  float: right;
+  margin: 12px 14px 0 0;
+  background: var(--navy);
+  color: var(--white);
+  border: none;
+  border-radius: 50%;
+  width: 34px; height: 34px;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 10;
+  flex-shrink: 0;
+}
+.modal-content { padding: 0 0 24px; }
+
+/* ─── FOLLETO INLINE ─── */
+/* (Copiamos los estilos del folleto dentro del modal) */
+.folleto { font-family: 'Nunito', sans-serif; }
+.folleto-header {
+  background: linear-gradient(135deg, #0d1b2a 0%, #1b3a5c 60%, #1e6091 100%);
+  text-align: center; padding: 30px 24px 26px;
+}
+.folleto-header .fb { display:inline-block;background:rgba(93,173,226,.25);color:#aed6f1;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:4px 14px;border-radius:20px;border:1px solid rgba(93,173,226,.3);margin-bottom:12px; }
+.folleto-header h1 { font-family:'Poppins',sans-serif;font-size:22px;font-weight:800;color:#fff;line-height:1.2;margin-bottom:6px; }
+.folleto-header h1 span { color:#5dade2; }
+.folleto-header p { font-size:12px;color:#aed6f1; }
+.f-alert { background:linear-gradient(90deg,#2e86c1,#5dade2);color:#fff;padding:12px 20px;display:flex;align-items:flex-start;gap:10px;font-size:12px;line-height:1.5; }
+.f-alert strong { display:block;font-size:13px;margin-bottom:2px; }
+.f-tab { text-align:center;margin:22px 0 0; }
+.f-tab-btn { display:inline-block;padding:9px 28px;border-radius:30px;font-weight:800;font-size:12px;color:#fff; }
+.f-tab-n { background:linear-gradient(90deg,#2e86c1,#5dade2); }
+.f-tab-p { background:linear-gradient(90deg,#1b3a5c,#1e6091); }
+.f-card { background:#fff;border-radius:16px;margin:16px 16px 0;box-shadow:0 3px 14px rgba(13,27,42,.09);overflow:hidden; }
+.f-card-h { padding:12px 18px 9px;border-bottom:1px solid #d6eaf8; }
+.f-card-h .lbl { font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#5d7a99;margin-bottom:2px; }
+.f-card-h h2 { font-size:14px;font-weight:800;color:#1a2535; }
+.f-card-b { padding:14px 18px; }
+.f-grid { display:grid;grid-template-columns:1fr 1fr;gap:10px; }
+.f-pow { background:#eaf4fb;border:1.5px solid #d6eaf8;border-radius:12px;padding:12px 10px;text-align:center; }
+.f-pow .pi { font-size:22px;margin-bottom:6px; }
+.f-pow p { font-size:11px;font-weight:600;color:#2e4057;line-height:1.4; }
+.f-wlist { list-style:none; }
+.f-wlist li { display:flex;align-items:flex-start;gap:8px;padding:9px 0;border-bottom:1px solid #d6eaf8;font-size:12px;color:#2e4057;line-height:1.4; }
+.f-wlist li:last-child { border-bottom:none; }
+.wd { width:20px;height:20px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#fff;margin-top:1px; }
+.wd.r{background:#e74c3c}.wd.o{background:#e67e22}.wd.y{background:#f39c12}.wd.t{background:#1abc9c}.wd.b{background:#2e86c1}
+.f-tags { display:flex;flex-wrap:wrap;gap:7px; }
+.f-tag { padding:5px 12px;border-radius:20px;font-size:11px;font-weight:700;display:flex;align-items:center;gap:4px; }
+.f-tag.sky  { background:#d6eaf8;color:#1e6091;border:1.5px solid #aed6f1; }
+.f-tag.navy { background:#eaf4fb;color:#0d1b2a;border:1.5px solid #aed6f1; }
+.f-tag.teal { background:#d0f0e8;color:#0e6655;border:1.5px solid #a9dfcf; }
+.f-tag.sl   { background:#dce8f0;color:#2c3e50;border:1.5px solid #b8d0e0; }
+.f-chal { background:linear-gradient(135deg,#0d1b2a,#1b3a5c);border-radius:16px;margin:16px 16px 0;padding:18px;color:#fff; }
+.f-chal .fsub { font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#aed6f1;margin-bottom:5px; }
+.f-chal h2 { font-size:14px;font-weight:800;margin-bottom:12px; }
+.f-chal-q { background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px 14px;font-size:12px;font-weight:700;color:#aed6f1;margin-bottom:8px;text-align:center; }
+.f-chal-i { background:rgba(93,173,226,.18);border-left:4px solid #5dade2;border-radius:0 8px 8px 0;padding:8px 12px;margin-bottom:7px;font-size:12px;color:#fff;display:flex;align-items:center;gap:8px; }
+.f-chal-i:last-child{margin-bottom:0}
+.chn { width:22px;height:22px;border-radius:50%;background:#2e86c1;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;flex-shrink:0; }
+.f-tt { width:100%;border-collapse:separate;border-spacing:0; }
+.f-tt thead tr th { background:#1b3a5c;color:#aed6f1;font-size:11px;padding:9px 7px;text-align:center; }
+.f-tt thead tr th:first-child{border-radius:10px 0 0 0}.f-tt thead tr th:last-child{border-radius:0 10px 0 0}
+.f-tt tbody tr td { padding:10px 7px;font-size:11px;text-align:center;border-bottom:1px solid #d6eaf8;font-weight:600;color:#2e4057; }
+.f-tt tbody tr:nth-child(even) td { background:#eaf4fb; }
+.achip { display:inline-block;background:#2e86c1;color:#fff;border-radius:20px;padding:2px 10px;font-size:10px;font-weight:700;margin-bottom:3px; }
+.achip.nv{background:#1b3a5c}
+.tv { font-size:12px;font-weight:700;color:#1a2535; }
+.tn { font-size:10px;color:#5d7a99;margin-top:1px; }
+.f-note { background:#eaf4fb;border-left:4px solid #2e86c1;border-radius:0 8px 8px 0;padding:9px 12px;font-size:11px;color:#2e4057;line-height:1.5;margin-top:10px; }
+.f-slist { list-style:none; }
+.f-sitem { display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #d6eaf8;align-items:flex-start; }
+.f-sitem:last-child{border-bottom:none}
+.si { width:34px;height:34px;border-radius:10px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:16px; }
+.si.b{background:#d6eaf8}.si.t{background:#d0f0e8}.si.s{background:#dce8f0}.si.n{background:#eaf4fb}.si.k{background:#c8e6f8}
+.st { font-size:12px;font-weight:800;color:#1a2535;margin-bottom:2px; }
+.sd { font-size:11px;color:#5d7a99;line-height:1.5; }
+.f-accord { background:linear-gradient(135deg,#2e86c1,#1e6091);border-radius:16px;margin:16px 16px 0;padding:18px;color:#fff; }
+.f-accord .fsub { font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:5px; }
+.f-accord h2 { font-size:14px;font-weight:800;margin-bottom:8px; }
+.f-ai { background:rgba(255,255,255,.15);border-radius:9px;padding:9px 12px;font-size:11px;color:rgba(255,255,255,.9);margin-bottom:12px;line-height:1.5; }
+.f-aq { display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:12px;color:rgba(255,255,255,.92); }
+.f-aq:last-child{border-bottom:none}
+.qn { background:rgba(255,255,255,.25);border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;flex-shrink:0;margin-top:1px; }
+.f-alist{list-style:none}
+.f-ai2{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid #d6eaf8;align-items:flex-start;font-size:12px;color:#2e4057;line-height:1.4;}
+.f-ai2:last-child{border-bottom:none}
+.ad{width:7px;height:7px;border-radius:50%;background:#2e86c1;flex-shrink:0;margin-top:4px;}
+.ad.r{background:#e74c3c}
+.f-foot{background:linear-gradient(135deg,#0d1b2a,#1b3a5c);margin:16px 16px 0;border-radius:16px;padding:22px;text-align:center;color:#fff;}
+.f-foot h3{font-size:14px;font-weight:800;margin-bottom:5px;}
+.f-foot p{font-size:11px;color:#aed6f1;margin-bottom:14px;}
+.f-bbar{background:#0d1b2a;text-align:center;padding:14px;font-size:10px;color:#aed6f1;display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px;}
+.f-bbar span{opacity:.7}
+
+/* ── FOOTER ── */
+.page-footer {
+  text-align: center;
+  padding: 24px;
+  font-size: 11px;
+  color: var(--text-light);
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <span class="hero-emoji">📱 💻</span>
+  <div class="badge">Campaña de Salud Pública</div>
+  <h1>Pantallas y Familia:<br><span>¡Cuidémonos Juntos!</span></h1>
+  <p>Guía gratuita para que tu familia use las pantallas de forma saludable.<br>Sin descarga. Sin registro. Solo abrí el link.</p>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+  <!-- INTRO -->
+  <div class="intro-card">
+    <h2>👋 Hola, papá o mamá</h2>
+    <p>Este folleto fue creado especialmente para ayudarte a establecer hábitos saludables con las pantallas en casa. Es sencillo, claro y pueden leerlo juntos con tus hijos.</p>
+    <div class="highlight">
+      ⏱️ Lectura de <strong>5 minutos</strong> · 100% gratuito · Podés compartirlo con quien quieras
+    </div>
+  </div>
+
+  <!-- WHAT'S INSIDE -->
+  <div class="inside-card">
+    <h2>📋 ¿Qué encontrás en el folleto?</h2>
+    <ul class="inside-list">
+      <li class="inside-item">
+        <div class="i-icon blue">⚡</div>
+        <div>
+          <div class="i-title">6 hábitos saludables para los niños</div>
+          <div class="i-desc">Rutinas simples que los chicos pueden adoptar desde hoy mismo.</div>
+        </div>
+      </li>
+      <li class="inside-item">
+        <div class="i-icon teal">🚨</div>
+        <div>
+          <div class="i-title">Señales de uso excesivo</div>
+          <div class="i-desc">Cómo reconocer cuando las pantallas están afectando a tu hijo.</div>
+        </div>
+      </li>
+      <li class="inside-item">
+        <div class="i-icon slate">📊</div>
+        <div>
+          <div class="i-title">Guía de tiempos por edad</div>
+          <div class="i-desc">Cuántas horas de pantalla son adecuadas según la edad del niño.</div>
+        </div>
+      </li>
+      <li class="inside-item">
+        <div class="i-icon mist">🛠️</div>
+        <div>
+          <div class="i-title">Estrategias para el hogar</div>
+          <div class="i-desc">Herramientas concretas que funcionan en familia.</div>
+        </div>
+      </li>
+      <li class="inside-item">
+        <div class="i-icon blue">📋</div>
+        <div>
+          <div class="i-title">El Acuerdo Familiar de Pantallas</div>
+          <div class="i-desc">Un plan que podés crear junto a tus hijos para cumplir las reglas.</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-card">
+    <h2>¡Está todo listo!</h2>
+    <p>Tocá el botón para leer el folleto completo ahora mismo, directamente desde tu celular.</p>
+    <div class="btn-group">
+      <button class="btn btn-primary" onclick="openFolleto()">📖 Ver el folleto completo</button>
+      <button class="btn btn-secondary" onclick="descargar()">⬇️ Guardar en mi dispositivo</button>
+    </div>
+  </div>
+
+  <!-- SHARE -->
+  <div class="share-strip">
+    <h2>💌 Compartilo con otras familias</h2>
+    <p>Cada familia que lo recibe es un hogar con mejores hábitos digitales.</p>
+    <div class="share-btns">
+      <a class="share-btn share-wa" href="https://wa.me/?text=Hola%21+Te+comparto+este+folleto+gratuito+sobre+el+uso+saludable+de+pantallas+en+familia+%F0%9F%93%B1+%E2%9E%9C+[PEGA+TU+LINK+AQU%C3%8D]" target="_blank">
+        💬 WhatsApp
+      </a>
+      <a class="share-btn share-mail" href="mailto:?subject=Folleto%20Pantallas%20y%20Familia&body=Te%20comparto%20este%20folleto%20gratuito%20sobre%20el%20uso%20saludable%20de%20pantallas%20en%20familia.%20%0A%0A[PEGA%20TU%20LINK%20AQU%C3%8D]">
+        📧 Email
+      </a>
+      <button class="share-btn share-copy" onclick="copiarLink()">
+        🔗 Copiar link
+      </button>
+    </div>
+    <div class="copy-feedback" id="copyFeedback">✅ ¡Link copiado!</div>
+  </div>
+
+</div>
+
+<div class="page-footer">🏥 Proyecto de Salud Pública · Juntos cuidamos tu salud ❤️</div>
+
+<!-- ══════════ MODAL CON EL FOLLETO ══════════ -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeOnBg(event)">
+  <div class="modal-box" id="modalBox">
+    <button class="modal-close" onclick="closeFolleto()">✕</button>
+    <div class="modal-content folleto">
+
+      <div class="folleto-header">
+        <div style="font-size:26px;margin-bottom:8px;">📱 💻</div>
+        <div class="fb">Campaña de Salud Pública</div>
+        <h1>Pantallas y Familia:<br><span>¡Cuidémonos Juntos!</span></h1>
+        <p>Una guía para niños y padres sobre el uso saludable de las pantallas.</p>
+      </div>
+
+      <div class="f-alert">
+        <span style="font-size:18px;flex-shrink:0;">⭐</span>
+        <div><strong>Recordá siempre:</strong> Las pantallas pueden ser divertidas y útiles, pero usarlas demasiado puede afectar la salud de toda la familia. ¡Juntos podemos crear mejores hábitos!</div>
+      </div>
+
+      <div class="f-tab"><span class="f-tab-btn f-tab-n">👦 Para los Niños</span></div>
+
+      <!-- SUPERPODERES -->
+      <div class="f-card">
+        <div class="f-card-h"><div class="lbl">Mis Superpoderes</div><h2>⚡ 6 hábitos para cuidarme</h2></div>
+        <div class="f-card-b">
+          <div class="f-grid">
+            <div class="f-pow"><div class="pi">🌙</div><p>Apago las pantallas 1 hora antes de dormir</p></div>
+            <div class="f-pow"><div class="pi">⏰</div><p>Uso pantallas máximo 2 horas al día</p></div>
+            <div class="f-pow"><div class="pi">🧍</div><p>Me siento derecho y a buena distancia</p></div>
+            <div class="f-pow"><div class="pi">🍽️</div><p>Sin pantallas mientras como con mi familia</p></div>
+            <div class="f-pow"><div class="pi">🏃</div><p>Hago al menos 1 hora de actividad física al día</p></div>
+            <div class="f-pow"><div class="pi">📚</div><p>Primero tareas, ¡luego pantallas!</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SEÑALES -->
+      <div class="f-card">
+        <div class="f-card-h"><div class="lbl">¡Presta Atención!</div><h2>🚨 Señales de que usas demasiadas pantallas</h2></div>
+        <div class="f-card-b">
+          <ul class="f-wlist">
+            <li><span class="wd r">!</span> Tus ojos se sienten cansados, rojos o te duele la cabeza</li>
+            <li><span class="wd o">!</span> Te enojas mucho cuando te quitan la pantalla</li>
+            <li><span class="wd y">!</span> Tienes sueño en el colegio o no puedes dormir bien</li>
+            <li><span class="wd b">!</span> Ya no quieres jugar afuera ni con tus amigos</li>
+            <li><span class="wd t">!</span> Comes sin darte cuenta porque estás mirando la pantalla</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ACTIVIDADES -->
+      <div class="f-card">
+        <div class="f-card-h"><div class="lbl">¡Divertite Sin Pantallas!</div><h2>🎉 Ideas geniales para hacer hoy</h2></div>
+        <div class="f-card-b">
+          <div class="f-tags">
+            <span class="f-tag sky">🎨 Dibujar o pintar</span>
+            <span class="f-tag navy">📖 Leer un libro</span>
+            <span class="f-tag teal">🎮 Jugar afuera</span>
+            <span class="f-tag sky">⚽ Bailar o saltar</span>
+            <span class="f-tag sl">🧩 Rompecabezas</span>
+            <span class="f-tag navy">🤝 Jugar con amigos</span>
+            <span class="f-tag teal">🐾 Cuidar una mascota</span>
+            <span class="f-tag sky">👩‍🍳 Cocinar en familia</span>
+            <span class="f-tag sl">🎲 Juegos de mesa</span>
+            <span class="f-tag navy">🚲 Andar en bici</span>
+            <span class="f-tag teal">🎭 Hacer teatro</span>
+            <span class="f-tag sky">✍️ Escribir un cuento</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESAFÍO -->
+      <div class="f-chal">
+        <div class="fsub">¡Acepta el Desafío!</div>
+        <h2>🏆 Mi reto de esta semana</h2>
+        <div class="f-chal-q">¿Puedes hacerlo? ¡Yo puedo!</div>
+        <div class="f-chal-i"><span class="chn">1</span> Un día sin pantallas y con actividad al aire libre</div>
+        <div class="f-chal-i"><span class="chn">2</span> Apagar el celular 1 hora antes de dormir toda la semana</div>
+        <div class="f-chal-i"><span class="chn">3</span> Comer sin pantallas y hablar con tu familia</div>
+        <div class="f-chal-i"><span class="chn">4</span> Proponer un juego sin pantallas a tus amigos o hermanos</div>
+      </div>
+
+      <div class="f-tab" style="margin-top:24px;"><span class="f-tab-btn f-tab-p">👨‍👩‍👧 Para los Padres</span></div>
+
+      <!-- TIEMPO POR EDAD -->
+      <div class="f-card">
+        <div class="f-card-h"><div class="lbl">Guía por Edad — Primaria</div><h2>📊 ¿Cuánto tiempo es adecuado?</h2></div>
+        <div class="f-card-b">
+          <table class="f-tt">
+            <thead><tr><th>Edad</th><th>⏱️ Tiempo máximo recreativo al día</th></tr></thead>
+            <tbody>
+              <tr><td><span class="achip">4–5 años</span></td><td><div class="tv">1 hora al día</div><div class="tn">con supervisión activa</div></td></tr>
+              <tr><td><span class="achip">6–7 años</span></td><td><div class="tv">1,5 horas</div><div class="tn">Priorizar juego y lectura</div></td></tr>
+              <tr><td><span class="achip nv">8 años+</span></td><td><div class="tv">Máximo 2 horas de contenido de calidad</div></td></tr>
+              <tr><td><span class="achip nv">Siempre</span></td><td><div class="tv">Sin pantallas 30 min antes de dormir</div></td></tr>
+            </tbody>
+          </table>
+          <div class="f-note">✏️ El tiempo de tareas escolares no cuenta como recreativo, pero también debés hacer pausas activas.</div>
+        </div>
+      </div>
+
+      <!-- ESTRATEGIAS -->
+      <div class="f-card">
+        <div class="f-card-h"><div class="lbl">Herramientas para el Hogar</div><h2>🛠️ Estrategias que funcionan en familia</h2></div>
+        <div class="f-card-b">
+          <ul class="f-slist">
+            <li class="f-sitem"><div class="si b">🚫</div><div><div class="st">Crea zonas y horarios libres de pantalla</div><div class="sd">Dormitorios, mesa del comedor y hora antes de dormir sin dispositivos.</div></div></li>
+            <li class="f-sitem"><div class="si t">👀</div><div><div class="st">Supervisá el contenido que consumen</div><div class="sd">Activá controles parentales y hablá sobre lo que ven en internet.</div></div></li>
+            <li class="f-sitem"><div class="si k">🌟</div><div><div class="st">Sé el modelo que querés ver</div><div class="sd">Los niños imitan lo que observan. Reducí tu propio tiempo de pantalla.</div></div></li>
+            <li class="f-sitem"><div class="si s">🎯</div><div><div class="st">Proponé planes alternativos atractivos</div><div class="sd">Parques, juegos de mesa, cocinar juntos, manualidades.</div></div></li>
+            <li class="f-sitem"><div class="si n">💬</div><div><div class="st">Hablá sin juzgar sobre lo que ven</div><div class="sd">La conversación abierta construye confianza y previene riesgos.</div></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ACUERDO -->
+      <div class="f-accord">
+        <div class="fsub">¡Hagalo Juntos!</div>
+        <h2>📋 El Acuerdo Familiar de Pantallas</h2>
+        <div class="f-ai">Los niños respetan más las reglas que ayudaron a crear. Involúcralos en este proceso.</div>
+        <div class="f-aq"><span class="qn">1</span> ¿A qué hora se apagan las pantallas cada noche?</div>
+        <div class="f-aq"><span class="qn">2</span> ¿Cuáles son las zonas sin pantalla en casa?</div>
+        <div class="f-aq"><span class="qn">3</span> ¿Qué pasará si no se cumplen las reglas? (consecuencias claras)</div>
+        <div class="f-aq"><span class="qn">4</span> ¿Qué actividad familiar haremos sin pantallas cada semana?</div>
+        <div class="f-aq"><span class="qn">5</span> ¿Cómo nos ayudamos entre todos a cumplir el acuerdo?</div>
+      </div>
+
+      <!-- SEÑALES EXCESIVO -->
+      <div class="f-card">
+        <div class="f-card-h"><div class="lbl">Cuando el Uso Se Vuelve Excesivo</div><h2>⚠️ Señales para actuar en familia</h2></div>
+        <div class="f-card-b">
+          <div class="f-note" style="margin-top:0;margin-bottom:12px;">✅ Si notás estas señales, reforzá los acuerdos y buscá más actividades juntos.</div>
+          <ul class="f-alist">
+            <li class="f-ai2"><span class="ad r"></span> Se pone muy ansioso o agresivo cuando le quitan el dispositivo</li>
+            <li class="f-ai2"><span class="ad r"></span> Sus calificaciones bajan o ya no le interesa el colegio</li>
+            <li class="f-ai2"><span class="ad r"></span> Dejó de ver amigos o hacer actividades que antes disfrutaba</li>
+            <li class="f-ai2"><span class="ad"></span> Usa el dispositivo de madrugada o a escondidas</li>
+            <li class="f-ai2"><span class="ad"></span> Solo habla de juegos o videos y no le interesan otras conversaciones</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="f-foot">
+        <h3>📲 ¡Compartí este folleto!</h3>
+        <p>Cada familia que lo recibe es un hogar con mejores hábitos digitales.</p>
+        <button class="btn btn-primary" style="max-width:240px;margin:0 auto;" onclick="closeFolleto()">← Volver al inicio</button>
+      </div>
+
+      <div class="f-bbar">
+        <span>🏥 Proyecto de Salud Pública</span>
+        <span>•</span>
+        <span>🤝 Juntos cuidamos tu salud</span>
+        <span>•</span>
+        <span>❤️</span>
+      </div>
+
+    </div><!-- /modal-content -->
+  </div><!-- /modal-box -->
+</div><!-- /modal-overlay -->
+
+<script>
+  function openFolleto() {
+    document.getElementById('modalOverlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeFolleto() {
+    document.getElementById('modalOverlay').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function closeOnBg(e) {
+    if (e.target === document.getElementById('modalOverlay')) closeFolleto();
+  }
+  function descargar() {
+    // Genera un blob del folleto standalone y lo descarga
+    const link = document.createElement('a');
+    link.href = 'folleto_familias_v3.html';
+    link.download = 'Folleto_Pantallas_y_Familia.html';
+    link.click();
+  }
+  function copiarLink() {
+    const url = window.location.href;
+    navigator.clipboard.writeText(url).then(() => {
+      const fb = document.getElementById('copyFeedback');
+      fb.classList.add('show');
+      setTimeout(() => fb.classList.remove('show'), 2500);
+    }).catch(() => {
+      // fallback
+      const ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      const fb = document.getElementById('copyFeedback');
+      fb.classList.add('show');
+      setTimeout(() => fb.classList.remove('show'), 2500);
+    });
+  }
+</script>
+</body>
+</html>
